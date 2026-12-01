@@ -60,5 +60,21 @@ Summary: sorting 200k numbers took about 160-420 ms on the emulator and about 53
 ## Limitations
 Emulator measurements are less accurate than on a real device. Network results depend on the connection.
 
+## Screenshots
+| Dashboard | Budget alerts |
+|---|---|
+| ![Dashboard](screenshots/dashboard_png.png) | ![Budget alerts](screenshots/method_png.png) |
+
+| Network analyzer | Reports |
+|---|---|
+| ![Network](screenshots/network_png.png) | ![Reports](screenshots/reports_png.png) |
+
+### Samsung Galaxy Tab S6 Lite
+![Tablet dashboard](screenshots/tabletdashboard_png.jpg)
+![Tablet reports](screenshots/Tabletreport_png.jpg)
+
+### Unit tests
+![Tests passed](screenshots/tests-passed.png)
+
 ## Author
 Zakia Mohamud
