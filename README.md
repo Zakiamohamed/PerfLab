@@ -73,7 +73,7 @@ Emulator measurements are less accurate than on a real device. Network results d
 ![Tablet dashboard](screenshots/tabletdashboard_png.jpg)
 ![Tablet reports](screenshots/Tabletreport_png.jpg)
 
-### Unit tests
+ Unit tests
 ![Tests passed](screenshots/tests-passed.png)
 
 ## Author
